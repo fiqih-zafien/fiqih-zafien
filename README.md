@@ -49,6 +49,16 @@ Currently learning, experimenting, and developing my skills in the digital world
 
 ---
 
+## `MATRIX RAIN`
+
+<div align="center">
+
+<img src="./assets/green-contribution-rain.gif" width="100%" alt="Matrix Green Rain" />
+
+</div>
+
+---
+
 ## `03 / GITHUB ANALYTICS`
 
 <div align="center">
@@ -82,7 +92,7 @@ Currently learning, experimenting, and developing my skills in the digital world
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_My_Journey-0B111B?style=for-the-badge&logo=github&logoColor=EAF6FF)](https://github.com/fiqih-zafien)
-[![LinkedIn](https://shields.io)](https://linkedin.com/in/m-fiqih-muazaidin)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/m-fiqih-muazaidin)
 </div>
 
 ---
