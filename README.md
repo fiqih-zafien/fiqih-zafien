@@ -82,7 +82,7 @@ Currently learning, experimenting, and developing my skills in the digital world
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow_My_Journey-0B111B?style=for-the-badge&logo=github&logoColor=EAF6FF)](https://github.com/fiqih-zafien)
-
+[![LinkedIn](https://shields.io)](https://linkedin.com/in/m-fiqih-muazaidin)
 </div>
 
 ---
